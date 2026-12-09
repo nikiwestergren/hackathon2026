@@ -1,0 +1,30 @@
+{
+  "name": "eliq-insights-eon-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "build:single": "tsc --noEmit && SINGLE=1 vite build",
+    "contrast": "node scripts/contrast.mjs",
+    "data:example": "node scripts/export-mock.mjs",
+    "data:validate": "node scripts/validate-data.mjs",
+    "data:csv": "node scripts/csv-to-json.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
